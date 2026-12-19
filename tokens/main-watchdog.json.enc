@@ -1,0 +1,11 @@
+{
+  "schema": "qc_github_token_envelope_v1",
+  "version": 1,
+  "alg": "RSA-OAEP-256+AES-256-GCM",
+  "key_id": "super-20261220",
+  "aad": "perfectlp/qc-watchdog-relay:main:tokens/main-watchdog.json.enc:v1",
+  "wrapped_key": "jBkPffnph8OKHWUJNMoXCXz/cKqRfrq1kPwz61rCGfZg53aLkPR4rkdR9m4leNZOVOZLd2C9vAOsN/e5rFkbdbP/upXfJ0u7+ChkEs8BlDlQO1kwGVvofaAMcD+gagK1dpy3qESTvsk9Q3SInuPE/dmFNuMAMNAR/cBq37iAnJ/KhRgAmh+Dz2t+bYGl/7mni8RduxxuDcCJfXFXKwEZ8HKJ7iVMeehoATjZFC4gyQgduDEjOuY6XLJOaUi8A9vJla6+aV0DQe5mgVT2SxYEx4ZUKaxbQvJXRdEGA/On9C4GikAI1spe6M1btiPvmwOWcHK+XGr1YjWuNBMyGCrZdgyf27SBbj+awfolqpbt675osxJL7SBkXG6BqLMkDE7n/s1wu1FS5yKQXXlvYkyFBE7g63Uqt2zTPxUE0n/H8emZ9wt/wg80Ve7PencEtDr1C4opN4A2UD1gIhAIM7L45ur9VmJBFtcyiZEuWVkqiH+xlE8el0JyT/NpYeycCjIWoUWm1uW9+9Fe4FWyiB882k8FGezSTvW8ECSXnZgvB3i68vyJhPj/DUzR8XFvUjEils6zKoaNdIouupXbrl9aBRAfZ6h6dPLxakl7xIBf2xjwyavRekBwS4ZyL1rBqWgtoH+AafAOaCGlp9amWJDuM0vh0yZ01ITzTtVFnJp7+nM=",
+  "nonce": "vYKK1hRKtLc7NSjj",
+  "ciphertext": "N69IhliS6FVVz9c9sV/5zPlvm94uvH7xRBu4SdIadEtJIgv9rny6A37Ym0LQZvBPBBWSocfzIIyn5zpy1LtJkQ0k99RpeU3vwjj7Q6OPFAq0JCFRaV4v0OvDarWh/TJ9px57ouvuc4fDEjsICR9qXIjpXBTY4UrbaDhVLkWkBKX2ZMlYBxWaNHM7NF+1N4FpU+U88xQGmhG0oEXIMPffjECJly4D5Kj0qIKyyN8jS6WkuabJwNM5WyO6rQG3HGprKF0zMCIU/a9lV0zUjLk28UZqgQErgrS5BULJI32+pr4JQarmkWqoma4w/6jTt2CBt4bGwr+zXVxYF5oEoKmNibgf1CYPe+78dQ1P00aEMFeORgdDDPHOGsK806DpDQAimr20QHP/k/dESLPl904=",
+  "issued_at": "2026-12-20T01:21:39.482468+08:00"
+}
